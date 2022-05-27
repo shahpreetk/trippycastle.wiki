@@ -1,12 +1,12 @@
-### Tech Stack
+## Tech Stack
 
 The frontend was built using **_React_** with the **_Ionic Framework_**. HTTP requests to the backend were made using **_Axios_**. 
 
-### Initial Ideas for a GUI
+## Initial Ideas for a GUI
 
 Can be found [here](https://github.com/shahpreetk/trippycastle/wiki/Initial-Ideas)
 
-### Final Implementation
+## Final Implementation
 
 ### Fig. 1 Home Page
 ![Home Page](https://user-images.githubusercontent.com/46485763/170768949-02214d72-59da-46f2-b574-9d288c3bdeb2.png)
